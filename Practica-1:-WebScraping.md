@@ -16,6 +16,7 @@ Para la ejecución del script es necesario instalar las siguientes librerias:
 pip install requests
 pip install lxml
 pip install time
+pip install scheduler
 pip install pandas
 ```
 El fichero se ejecuta con el comando:
