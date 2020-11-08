@@ -5,7 +5,7 @@ Web Scraping de datos de covid-19.
 Este proyecto hace parte de la práctica de Web Scraping del curso *Tipología y ciclo de vida de los datos*, del master en *Ciencia de Datos* de la UOC, la cual consiste en la construcción de un dataset de estadísticas de covid-19 mediante el uso de técnicas de Web Scraping usando la página web *Worldometers*.
 
 ## Integrantes del equipo
-La actividad fue realizada de manera individual por Jhon Harry Loaiza.
+La actividad fue realizada por Jhon Harry Loaiza G y Pablo Jesús Sánchez Vargas.
 
 ## Ficheros del código fuente
 *covid19_scraping.py* es el archivo que ejecuta el scraping y crea el archivo csv con la información del día por países. 
